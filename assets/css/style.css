@@ -1,0 +1,18 @@
+body
+{
+     background-color:  #fff;
+}
+/* *
+{
+     font-size: 60px;
+     color: red;
+}
+p {
+     color: green!important;
+} */
+div p {
+font-size: 300px;
+}
+div, p{
+     font-size: 500px;
+}

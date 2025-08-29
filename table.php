@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+     <style>
+          table {
+               font-family: Arial, Helvetica, sans-serif;
+               border-collapse: collapse;
+               width: 100%;
+          }
+
+          td,
+          th {
+               border: 1px solid #ddd;
+               padding: 8px;
+          }
+
+          tr:nth-child(even) {
+               background-color: #f2f2f2;
+          }
+
+          tr:hover {
+               background-color: #ddd;
+          }
+
+          th {
+               padding-top: 12px;
+               padding-bottom: 12px;
+               text-align: left;
+               background-color: #04AA6D;
+               color: white;
+          }
+     </style>
+</head>
+
+<body>
+
+     <h1>A Fancy Table</h1>
+
+     <table>
+          <tr>
+               <th>Company</th>
+               <th>Contact</th>
+               <th>Country</th>
+          </tr>
+          <tr>
+               <td>Alfreds Futterkiste</td>
+               <td>Maria Anders</td>
+               <td>Germany</td>
+          </tr>
+          <tr>
+               <td>Berglunds snabbköp</td>
+               <td>Christina Berglund</td>
+               <td>Sweden</td>
+          </tr>
+          <tr>
+               <td>Centro comercial Moctezuma</td>
+               <td>Francisco Chang</td>
+               <td>Mexico</td>
+          </tr>
+         
+     </table>
+
+</body>
+
+</html>
